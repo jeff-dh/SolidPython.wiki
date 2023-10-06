@@ -1,1 +1,3 @@
 Welcome to the SolidPython wiki!
+
+This is work in progress. Please use the page sidebar to navigate to the content for now....
