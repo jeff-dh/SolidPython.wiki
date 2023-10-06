@@ -69,5 +69,5 @@ d.save_as_scad()
 
 Pros: you only import into the global namespace what you really need
 
-Cons: less convenient, import overhead
+Cons: import overhead
 
