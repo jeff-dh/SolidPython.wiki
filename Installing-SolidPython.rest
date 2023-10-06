@@ -1,0 +1,12 @@
+-  Install latest release via
+   `PyPI <https://pypi.python.org/pypi/solidpython2>`__:
+
+   .. code:: bash
+
+       pip install solidpython2
+
+- Install current master straight from Github:
+
+  .. code:: bash
+
+      pip install git+https://github.com/jeff-dh/SolidPython
