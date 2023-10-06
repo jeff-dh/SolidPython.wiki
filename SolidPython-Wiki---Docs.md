@@ -1,1 +1,1 @@
-Welcome to the SolidPython wiki!
+[[Getting Started]]
