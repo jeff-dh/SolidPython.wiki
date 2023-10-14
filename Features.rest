@@ -21,5 +21,4 @@ SolidPython supports the following features
 Jupyter Renderer
 ----------------
 
-SolidPython can be rendered inside a Jupyter Notebook using ViewScad. Unfortunately the pypi version of ``viewscad`` seems to be not compatible with ``solid2``. @jreiberkyle created `this viewscad fork <https://github.com/jreiberkyle/ViewSCAD>`__ and made it work with `solid2` (`#7 <https://github.com/jeff-dh/SolidPython/issues/7>`__)
-
+SolidPython2 can be rendered inside a Jupyter Notebook using `Jupyter SCAD <https://github.com/jreiberkyle/jupyterscad>`__.
