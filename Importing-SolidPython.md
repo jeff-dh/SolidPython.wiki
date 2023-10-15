@@ -30,13 +30,6 @@ coding style. Furthermore if SolidPython is used in more complex environments
 with minimal SolidPython fractions it might not be what you want. The `solid2`
 namespace does not collide with default `__builtins__`.
 
-If you use bosl2 this style becomes critical, because the bosl2 extension
-contains identifiers which do collide with the default `__builtins__` 
-([#45](https://github.com/jeff-dh/SolidPython/issues/45)). If you use this 
-style with the bosl2 library, make sure to read 
-[#45](https://github.com/jeff-dh/SolidPython/issues/45) and be aware
-of it!
-
 
 ## import solid2 as s
 
