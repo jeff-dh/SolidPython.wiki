@@ -68,7 +68,7 @@ base = base - hole
 
 # create enclosure lid
 lid = cube(100, 50, 5).translate(0, 0, 0)
-label = text('box').translate(5, 5, 5)
+label = text('box').linear_extrude(height=1).translate(5, 5, 5)
 lid = lid + label
 
 # create reusable screw hole function
